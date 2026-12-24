@@ -1,0 +1,207 @@
+<!doctype html>
+<!-- When Patreon opens: change data-members="soon" to data-members="open". It opens The apps; take "This one opens later." away from a tier once Patreon sells it. -->
+<html lang="en" data-members="open">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOMMY HXSH: I wanted these apps, so I made them</title>
+<meta name="description" content="A music studio you can sing into, a PC you can talk to, and a to-do list where Claude does the tasks. More on the way.">
+<link rel="canonical" href="https://tommyhxsh.dev/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tommyhxsh.dev/">
+<meta property="og:title" content="I wanted these apps, so I made them.">
+<meta property="og:description" content="A music studio you can sing into, a PC you can talk to, and a to-do list where Claude does the tasks. More on the way.">
+<meta property="og:image" content="https://tommyhxsh.dev/media/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="I wanted these apps, so I made them. TOMMY HXSH">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#090405">
+<link rel="icon" href="media/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="media/icon.png">
+<link rel="preload" href="fonts/big-shoulders-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#apps">Skip to the apps</a>
+
+<header class="top">
+  <a class="name" href="#start">TOMMY HXSH</a>
+  <nav aria-label="On this page">
+    <a href="#apps">Apps</a>
+    <a href="#game">Game</a>
+    <a href="#about">About me</a>
+    <a href="#get" class="strong">Get the apps</a>
+  </nav>
+</header>
+
+<main id="start">
+  <section class="hero" aria-labelledby="promise">
+    <div class="rings" aria-hidden="true"><i></i><i></i></div>
+    <div class="win side left" aria-hidden="true" style="--glow:#ff8a2a"><video data-loop muted loop playsinline preload="none" poster="media/padlab-beat.webp" width="1920" height="1200"><source src="media/padlab-beat.mp4" type="video/mp4"></video></div>
+    <div class="win side right" aria-hidden="true" style="--glow:#ff2d78"><video data-loop muted loop playsinline preload="none" poster="media/handsfree.webp" width="1920" height="1200"><source src="media/handsfree.mp4" type="video/mp4"></video></div>
+    <div class="say">
+      <img class="me" src="media/tommy.webp" alt="" width="640" height="640">
+      <h1 id="promise">I wanted these apps, <b>so I made them.</b></h1>
+      <p>A music studio I can sing into. A PC I can talk to. A to-do list where Claude does the tasks. I've been a hands-on developer for 10+ years, and these are the ones I always wanted. You can use them too.</p>
+      <div class="do">
+        <button class="main" id="watch" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Watch them work, 31 seconds</button>
+        <a class="plain" href="#get">Get the apps</a>
+      </div>
+    </div>
+  </section>
+
+  <div id="apps">
+    <article class="app" style="--glow:#ff8a2a" aria-labelledby="padlab">
+      <div class="text">
+        <h2 id="padlab">PadLab</h2>
+        <p class="lead">Make the beat, then sing on top of it.</p>
+        <p>Drop in a song, and it finds the tempo and the key. Then sing: your voice is tuned while you're still singing, not afterwards.</p>
+        <p>Thirteen drum kits are inside, so it plays before you load a single sample. Use an MPC Studio Black, any MIDI keyboard, or the keys you type on.</p>
+        <p class="on">Windows 11, and Macs with an Apple chip</p>
+      </div>
+      <div class="show" data-tabs>
+        <figure class="win">
+          <div role="tabpanel" id="padlab-0" aria-labelledby="padlab-tab-0"><video data-loop data-sound muted loop playsinline preload="none" data-tall poster="media/padlab-beat.webp" width="1920" height="1200" aria-label="A trap beat built step by step in PadLab, then its bells, then the mixer"><source src="media/padlab-beat.mp4" type="video/mp4"></video></div>
+          <div role="tabpanel" id="padlab-1" aria-labelledby="padlab-tab-1" hidden><video data-loop muted loop playsinline preload="none" data-tall poster="media/padlab-sing.webp" width="1920" height="1200" aria-label="A singer's pitch drawn as an orange line that snaps to the notes of the song"><source src="media/padlab-sing.mp4" type="video/mp4"></video></div>
+        </figure>
+        <div class="tabs" role="tablist" aria-label="What to look at"><button type="button" role="tab" id="padlab-tab-0" aria-controls="padlab-0" aria-selected="true">Make the beat</button><button type="button" role="tab" id="padlab-tab-1" aria-controls="padlab-1" aria-selected="false" tabindex="-1">Sing on it</button></div>
+      </div>
+    </article>
+
+    <article class="app turned" style="--glow:#ff2d78" aria-labelledby="handsfree">
+      <div class="text">
+        <h2 id="handsfree">Handsfree</h2>
+        <p class="lead">Talk to your PC, and it does it.</p>
+        <p>Close its window and just talk. A small card at the top of your screen shows what it heard, and a pink pointer shows what it's about to press.</p>
+        <ol class="steps" id="steps">
+          <li class="now">It hears you, on your own PC</li>
+          <li>Claude works out what you meant</li>
+          <li>It does it on the screen</li>
+          <li>It tells you what it did</li>
+        </ol>
+        <p>Sending, deleting, paying or installing needs a clear yes from you first. It understands English, Russian, Latvian and about twenty other languages.</p>
+        <p class="on">Windows 10 and 11, and Macs with an Apple chip. Uses your own Claude plan.</p>
+      </div>
+      <div class="show" data-tabs>
+        <figure class="win">
+          <div role="tabpanel" id="handsfree-0" aria-labelledby="handsfree-tab-0"><video data-loop data-sound muted loop playsinline preload="none" data-tall poster="media/handsfree.webp" width="1920" height="1200" aria-label="Somebody asks for music. Handsfree's card shows the words, its pointer presses Play, and it turns the volume down. Then it asks for a yes before it sends an email" id="talk"><source src="media/handsfree.mp4" type="video/mp4"></video></div>
+          <div role="tabpanel" id="handsfree-1" aria-labelledby="handsfree-tab-1" hidden><img src="media/talk-speaking.webp" alt="The Handsfree window: the conversation so far, and it answering “Turned it up to 45%”" width="1600" height="1025" loading="lazy"></div>
+        </figure>
+        <div class="tabs" role="tablist" aria-label="What to look at"><button type="button" role="tab" id="handsfree-tab-0" aria-controls="handsfree-0" aria-selected="true">Over your desktop</button><button type="button" role="tab" id="handsfree-tab-1" aria-controls="handsfree-1" aria-selected="false" tabindex="-1">Its own window</button></div>
+      </div>
+    </article>
+
+    <article class="app" style="--glow:#7b86ea" aria-labelledby="taskboard">
+      <div class="text">
+        <h2 id="taskboard">Taskboard</h2>
+        <p class="lead">Write one line. Claude builds it.</p>
+        <p>It's a mod for Claude Code: the board sits right beside the chat. Claude reads your code and turns your line into a proper ticket. Press one button, and it does the work, writes down what it changed, and moves the card to review.</p>
+        <p>Your part is saying what you want, and checking that it's good.</p>
+        <p class="on">Inside Claude Code, in the terminal or the desktop app. Uses your own Claude plan.</p>
+      </div>
+      <div class="show" data-tabs>
+        <figure class="win">
+          <div role="tabpanel" id="taskboard-0" aria-labelledby="taskboard-tab-0"><video data-loop muted loop playsinline preload="none" data-tall poster="media/taskboard-claude.webp" width="1920" height="1200" aria-label="Claude Code in a terminal. A task is typed, it appears on the board beside the chat, and a ticket opens with a button to hand it to Claude"><source src="media/taskboard-claude.mp4" type="video/mp4"></video></div>
+          <div role="tabpanel" id="taskboard-1" aria-labelledby="taskboard-tab-1" hidden><video data-loop muted loop playsinline preload="none" poster="media/taskboard.webp" width="1920" height="1200" aria-label="A card moving across the board by itself while Claude works on it"><source src="media/taskboard.mp4" type="video/mp4"></video></div>
+        </figure>
+        <div class="tabs" role="tablist" aria-label="What to look at"><button type="button" role="tab" id="taskboard-tab-0" aria-controls="taskboard-0" aria-selected="true">Inside Claude Code</button><button type="button" role="tab" id="taskboard-tab-1" aria-controls="taskboard-1" aria-selected="false" tabindex="-1">In the browser</button></div>
+      </div>
+    </article>
+  </div>
+
+  <section class="game" id="game" aria-labelledby="cold">
+    <div class="film"><video data-loop data-sound muted loop playsinline preload="none" poster="media/cold.webp" width="720" height="1280" aria-label="A chip warming up until the name Cold Silicon appears"><source src="media/cold.mp4" type="video/mp4"></video></div>
+    <div class="text">
+      <h2 id="cold">Cold Silicon</h2>
+      <p class="lead">The richer you get, the hotter you glow. And the machines can see heat.</p>
+      <p>A survival game on an island that belongs to machines. You gather, you build, you bank cores. They build too, with the same parts you do.</p>
+      <p class="on">In the making. The videos show how it's going.</p>
+    </div>
+    <figure class="plays">
+      <div class="win"><video data-loop data-sound muted loop playsinline preload="none" poster="media/cold-gameplay.webp" width="1920" height="1080" aria-label="The island: a pier, a gatehouse at night, a machine foundry, and somebody running towards a walking machine as tall as a building"><source src="media/cold-gameplay.mp4" type="video/mp4"></video></div>
+      <figcaption>Filmed in the game, as it is today</figcaption>
+    </figure>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="tommy">
+    <div class="intro">
+      <img src="media/tommy.webp" alt="Drawing of Tommy: braids, a beard and a high black collar, in front of a red ring" width="800" height="800" loading="lazy">
+      <div>
+        <h2 id="tommy">I did this long before AI</h2>
+        <p class="lead">I'm Tommy, and I've been a hands-on developer for 10+ years, always with the newest technology. Now that's AI, and it takes what I make to another level.</p>
+      </div>
+    </div>
+    <ol class="jobs" aria-label="Where I've worked, in order">
+      <li style="--h:1"><b>On my own</b><span>Before any job</span></li>
+      <li style="--h:2"><b>Inkaso Baltija</b><span>Tech lead</span></li>
+      <li style="--h:3"><b>Ubiquiti</b><span>Full-stack engineer</span></li>
+      <li style="--h:4"><b>DeversiFi</b><span>Full stack</span></li>
+      <li style="--h:5"><b>Enjin</b><span>Blockchain engineer</span></li>
+      <li class="mark"><b>ChatGPT comes out</b></li>
+      <li class="ai" style="--h:8"><b>TOPG SYSTEMS</b><span>CTO, solutions architect</span></li>
+      <li class="ai" style="--h:9"><b>DAWN</b><span>Protocol lead, then CTO</span></li>
+    </ol>
+    <div class="more">
+      <div>
+        <h3>What I write</h3>
+        <p>TypeScript, JavaScript, React and React Native, Node.js, Go, Rust, PHP. Smart contracts in Solidity, programs on Solana, whole chains with Substrate. MongoDB and Linux under it.</p>
+        <p>PadLab and Handsfree are Rust. Taskboard is TypeScript. Cold Silicon is C++ in Unreal Engine 5.</p>
+      </div>
+      <div>
+        <h3>What AI changed</h3>
+        <p>I knew this job long before it came along. Now Claude types a lot of the code, so I finally get to make all the things I always wanted.</p>
+        <p>I still decide how they're built, and I know what the code does, line by line. I show the work in the videos, including what broke.</p>
+        <ul>
+          <li><a href="https://www.youtube.com/@tommyhxsh">YouTube</a></li>
+          <li><a href="https://www.tiktok.com/@tommyhxsh">TikTok</a></li>
+          <li><a href="https://www.instagram.com/tommyhxsh/">Instagram</a></li>
+          <li><a href="https://www.patreon.com/tommyhxsh">Patreon</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="get" id="get" aria-labelledby="getthem">
+    <h2 id="getthem">Want them too?</h2>
+    <p class="lead">Become a member and take them all. Use them for anything, work too, and keep them if you leave. Just don't resell them.</p>
+    <div class="ways">
+      <div>
+        <h3>The apps</h3>
+        <p>Every app I've made, ready to run, and each new one. You also have a say in what I build next.</p>
+        <p class="cost">€5 a month</p>
+      </div>
+      <div>
+        <h3>The code</h3>
+        <p>All of that, and the source of every app on GitHub. Read it, build it, change it for yourself.</p>
+        <p class="cost">€10 a month</p>
+        <p class="when-open">This one opens later.</p>
+      </div>
+      <div>
+        <h3>Build with me</h3>
+        <p>All of that, and you work on them too. You get new apps before they're finished, I look at your changes first, and your name goes into the app you helped with.</p>
+        <p class="cost">€20 a month</p>
+        <p class="when-open">This one opens later.</p>
+      </div>
+    </div>
+    <div class="do when-open"><a class="main" href="https://www.patreon.com/tommyhxsh">Join on Patreon</a></div>
+    <div class="do when-soon">
+      <a class="main" href="https://www.patreon.com/tommyhxsh">See my Patreon</a>
+      <p>Memberships open there soon. You'll hear it first on <a href="https://www.youtube.com/@tommyhxsh?sub_confirmation=1">YouTube</a>.</p>
+    </div>
+  </section>
+
+</main>
+
+<button type="button" id="sound" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4.5v-15L8 9z"/><path class="waves" d="M16 8.6a5 5 0 0 1 0 6.8M18.6 6a8.6 8.6 0 0 1 0 12"/><path class="cross" d="m16.4 9.4 5.2 5.2m0-5.2-5.2 5.2"/></svg><span>Sound off</span></button>
+
+<footer>
+  <p>© 2026 TOMMY HXSH. This page sets no cookies and counts nobody.</p>
+  <p>Claude belongs to Anthropic, MPC to Akai, Patreon to Patreon. None of them made these apps.</p>
+  <button type="button" id="still" aria-pressed="false">Stop the moving pictures</button>
+</footer>
+
+<dialog id="film" aria-label="The apps at work, a video of 31 seconds"><video controls playsinline preload="none"></video><button type="button" aria-label="Close the video">Close</button></dialog>
+<script src="page.js" defer></script>
+</body>
+</html>
